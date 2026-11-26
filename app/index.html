@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NestEgg — Household Budget</title>
+<meta name="description" content="NestEgg is a household budget planner: track income and spending, set category budgets, save toward goals, and see where the money goes.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30"><ellipse cx="16" cy="19" rx="11" ry="12" fill="#f6b73c"/><ellipse cx="16" cy="19" rx="11" ry="12" fill="none" stroke="#7a4d00" stroke-width="1.6"/><path d="M11 19c0-3 2.2-5 5-5s5 2 5 5-2.2 5-5 5-5-2-5-5z" fill="#fff7e6"/><path d="M13.5 19.5h5M16 17v5" stroke="#c77f0a" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-name">NestEgg</span>
+      <span class="brand-sub">Household Budget</span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#/" data-route="">Overview</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/budgets" data-route="budgets">Budgets</a>
+      <a href="#/goals" data-route="goals">Goals</a>
+      <a href="#/reports" data-route="reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>NestEgg keeps your household money in one place. Your data never leaves this browser — everything is stored locally on your device.</p>
+    <p class="foot-links"><a href="#/transactions">Add a transaction</a> · <a href="#/budgets">Set a budget</a> · <a href="#/goals">Start a goal</a> · <a href="#/reports">Export CSV</a></p>
+  </div>
+</footer>
+<noscript><p class="noscript-note">NestEgg needs JavaScript to track your budget. Please enable it and reload.</p></noscript>
+</body>
+</html>
